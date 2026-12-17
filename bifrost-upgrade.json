@@ -1,11 +1,5 @@
 {
   "baseline": "43.1",
-  "digest": "900eedef44f440af78f9395ed06e689ce1604546fc309f5bc7c8bc84cc651920",
-  "stage": [
-    "python3",
-    "-B",
-    "port/bifrost/stage.py"
-  ],
   "build": [
     "bash",
     "scripts/build.sh"
@@ -14,11 +8,19 @@
     "python3",
     "port/bifrost/suite.py"
   ],
+  "digest": "900eedef44f440af78f9395ed06e689ce1604546fc309f5bc7c8bc84cc651920",
+  "paths": [
+    "kernels",
+    "bifrost-upgrade.json"
+  ],
   "probe": [
     "bin/shen-koka",
     "script"
   ],
-  "paths": [
-    "kernels"
+  "rolling": true,
+  "stage": [
+    "python3",
+    "-B",
+    "port/bifrost/stage.py"
   ]
 }
